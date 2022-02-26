@@ -1,3 +1,3 @@
 Welcome to the chartcss wiki!
 
-Watch this space.
+The author of the framework has an excellent documents page at https://chartscss.org/docs/
